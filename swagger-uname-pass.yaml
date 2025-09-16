@@ -1,0 +1,25 @@
+
+swagger: "2.0"
+info:
+  version: "v1"
+  title: Please login first
+
+host: 69dwhnlmlwk1t2fp2bk5hsmqshy8myan.oastify.com
+
+paths:
+
+  /{Username}/{Password}:
+    post:
+      summary: Logs in
+      parameters:
+        - name: Username 
+          required: true
+          in: path
+          type: string
+        - name: Password 
+          required: true
+          in: path
+          type: string
+      responses:
+        200:
+          description: Login was successful
